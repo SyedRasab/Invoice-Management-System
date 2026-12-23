@@ -1,10 +1,10 @@
 # 💎 Premium Invoice Management System
 
-![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-3.0-green?style=for-the-badge&logo=flask&logoColor=white)
-![Javascript](https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen?style=for-the-badge)
+[![Python](https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![Flask](https://img.shields.io/badge/Flask-3.0-green?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen?style=for-the-badge)](https://github.com/SyedRasab/Invoice-Management-System)
 
 > **An Enterprise-Grade, High-Performance Invoice Management Solution.**
 
@@ -29,30 +29,29 @@ This system is engineered for **silver trading businesses** and high-velocity re
 ### 🔹 Financial Management
 *   **Multi-Payment Support**: Accept Cash, Bank Transfer, Cheque, and Mobile Wallets.
 *   **Partial Payments**: Flexible payment tracking with advanced handling of deposits and remaining balances.
-*   **Audit Logging**: comprehensive security logs track every system action for full accountability.
+*   **Audit Logging**: Comprehensive security logs track every system action for full accountability.
 
 ### 🔹 Premium User Experience
 *   **Glassmorphism UI**: A visually stunning, translucent interface with blur effects and ambient lighting.
 *   **Responsive Design**: Flawless experience across Desktop, Tablet, and Mobile devices.
-*   **Interactive Dashboard**: dynamic charts and quick-action widgets for instant business insights.
+*   **Interactive Dashboard**: Dynamic charts and quick-action widgets for instant business insights.
 
 ### 🔹 Reporting & Export
-*   **📄 PDF Generation**: Professional, branded invoices generated instantly for printing or sharing.
+*   **📄 PDF Generation**: Professional, branded invoices generated instantly via ReportLab for printing or sharing.
 *   **📊 Excel Export**: One-click full database export for offline analysis and backup.
 
 ---
 
-## 📸 Visual Tour
+## 🏗️ System Architecture
 
-| **Executive Dashboard** | **Smart Invoice Creation** |
-|:---:|:---:|
-| <img src="screenshots/dashboard.png?raw=true" alt="Executive Dashboard" width="450"/> | <img src="screenshots/create_invoice.png?raw=true" alt="Invoice Creation" width="450"/> |
-| *Real-time insights and quick actions* | *Instant calculations with dual-mode support* |
-
-| **Glass Login Interface** | **Data Management** |
-|:---:|:---:|
-| <img src="screenshots/login.png?raw=true" alt="Glass Login" width="450"/> | <img src="screenshots/tables.png?raw=true" alt="Smart Tables" width="450"/> |
-| *Secure, aesthetic access point* | *Filterable, sortable data grids* |
+```mermaid
+flowchart LR
+    A["Glassmorphism Web UI<br/>(HTML / CSS / ES6 JS)"] -->|"REST API<br/>(js/api.js)"| B["Flask Blueprints<br/>& Auth Layer"]
+    B --> C["Billing Engine<br/>(Ready & Mazduri Modes<br/>+ Partial Payment Ledger)"]
+    C --> D["SQLAlchemy ORM<br/>& SQLite (invoice.db)"]
+    C --> E["ReportLab<br/>PDF Invoice Engine"]
+    C --> F["Excel Database<br/>Exporter"]
+```
 
 ---
 
@@ -60,8 +59,8 @@ This system is engineered for **silver trading businesses** and high-velocity re
 
 A clean, modular architecture ensures maintainability and scalability.
 
-```
-premium-invoice-management-system/
+```text
+Invoice-Management-System/
 ├── backend/                # 🧠 Application Logic (Flask)
 │   ├── app.py              # Main Application Entry Point
 │   ├── models.py           # Database Models (SQLAlchemy)
@@ -74,7 +73,10 @@ premium-invoice-management-system/
 │   └── index.html          # Main Dashboard Interface
 ├── data/                   # 💾 Persistence Layer
 │   └── invoice.db          # SQLite Database (Auto-generated)
-└── requirements.txt        # 📦 Dependency Definitions
+├── prepare_deploy.py       # Deployment helper script
+├── start_server.bat        # One-click Windows launcher
+├── LICENSE                 # MIT License
+└── SETUP_INSTRUCTIONS.md   # Additional setup notes
 ```
 
 ---
@@ -89,8 +91,8 @@ Get up and running in minutes.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/premium-invoice-management-system.git
-cd premium-invoice-management-system
+git clone https://github.com/SyedRasab/Invoice-Management-System.git
+cd Invoice-Management-System
 ```
 
 ### 2. Set Up Virtual Environment
@@ -164,8 +166,9 @@ This project is licensed under the **MIT License**. You are free to use, modify,
 
 **Developed by Syed Rasab Ul Haque**
 
-*   📧 **Email**: rasab1781@gmail.com
+*   📧 **Email**: [rasab1781@gmail.com](mailto:rasab1781@gmail.com)
 *   💼 **LinkedIn**: [www.linkedin.com/in/rasab3922](https://www.linkedin.com/in/rasab3922)
+*   🐙 **GitHub**: [github.com/SyedRasab](https://github.com/SyedRasab)
 
 ---
 
